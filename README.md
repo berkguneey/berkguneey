@@ -24,6 +24,12 @@ Java · Spring Boot · Spring Batch · Microservices · gRPC · Resilience4j · 
 
 **[grpc-demo](https://github.com/berkguneey/grpc-demo)** and **[basic-circuit-breaker](https://github.com/berkguneey/basic-circuit-breaker)**: gRPC and Resilience4j examples.
 
+## Open Source Contributions
+
+**[Thaw](https://github.com/thaw-app/Thaw)**: open-source macOS menu bar manager (Swift/SwiftUI, 13k+ stars)
+- [#2056](https://github.com/thaw-app/Thaw/pull/2056): fixed Undo/Redo staying enabled after the history was cleared, keeping UI state in sync with `UndoManager`
+- [#2061](https://github.com/thaw-app/Thaw/pull/2061): fixed the Layout list ignoring checkbox clicks after a drag was interrupted by a right-click, with regression tests
+
 ## Connect
 
 [Website](https://berkguney.com) · [LinkedIn](https://www.linkedin.com/in/berkguneey) · [Medium](https://medium.com/@berkguneey)
