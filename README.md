@@ -24,6 +24,9 @@ Java · Spring Boot · Spring Batch · Microservices · gRPC · Resilience4j · 
 
 ## Open Source Contributions
 
+**[Elasticsearch](https://github.com/elastic/elasticsearch)**: distributed search and analytics engine (Java, 79k+ stars)
+- [#171775](https://github.com/elastic/elasticsearch/pull/171775): implemented `mutateInstance` in `MlMemoryStatsTests` and `CacheInfoTests` so each call changes exactly one field, letting the equals/hashCode tests catch fields those methods ignore
+
 **[Thaw](https://github.com/thaw-app/Thaw)**: open-source macOS menu bar manager (Swift/SwiftUI, 13k+ stars)
 - [#2056](https://github.com/thaw-app/Thaw/pull/2056): fixed Undo/Redo staying enabled after the history was cleared, keeping UI state in sync with `UndoManager`
 - [#2061](https://github.com/thaw-app/Thaw/pull/2061): fixed the Layout list ignoring checkbox clicks after a drag was interrupted by a right-click, with regression tests
